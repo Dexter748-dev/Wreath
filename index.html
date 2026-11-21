@@ -402,6 +402,16 @@
     /* New for Christmas */
     .cards { display: grid; gap: 22px; }
 
+    /* The newest piece, shown wide above the rest */
+    .card.spotlight { margin-bottom: 22px; }
+    .card.feature.spotlight h3 { font-size: clamp(1.5rem, 3.4vw, 2rem); }
+    .card.spotlight .card-body p { font-size: 1.05rem; }
+
+    @media (min-width: 700px) {
+      .card.spotlight { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; }
+      .card.spotlight .card-body { padding: 32px 36px; }
+    }
+
     /* Phones: featured wreaths full width, the smaller pieces two to a row */
     @media (min-width: 360px) and (max-width: 599px) {
       .cards { grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -670,6 +680,17 @@
           <h2>New for <em>Christmas</em></h2>
           <p class="intro">This year's individually crafted Christmas wreaths and free-standing decorations. Each one is unique, and some are made with repurposed pieces.</p>
         </div>
+        <article class="card feature spotlight reveal">
+          <div class="card-media">
+            <img src="images/golden-lit-wreath.jpg" width="1000" height="1000" loading="lazy" decoding="async"
+                 alt="Large wreath of gold leaves, rose-gold sprays, copper and gold baubles, burgundy lilies and red berries, lit with warm fairy lights">
+          </div>
+          <div class="card-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#spark"/></svg>Just added · Fully lit</span>
+            <h3>Golden lit wreath</h3>
+            <p>A large, fully lit wreath of gold leaves and rose-gold sprays, with copper and gold baubles, burgundy lilies, red berries and a rose-gold bow.</p>
+          </div>
+        </article>
         <div class="cards">
           <article class="card feature reveal">
             <div class="card-media">
