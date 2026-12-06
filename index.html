@@ -97,7 +97,7 @@
     h2 { font-size: clamp(2rem, 5.2vw, 3.1rem); }
     h3 { font-size: 1.3rem; letter-spacing: -.01em; }
     h1 em, h2 em, .brand em { font-weight: 500; }
-    h2 em { color: var(--berry); }
+    h2 em, .fair-head em { color: var(--berry); }
     p { margin: 0 0 1em; }
 
     a { color: inherit; }
@@ -501,6 +501,11 @@
     .frame { overflow: hidden; border-radius: var(--radius); isolation: isolate; }
     .frame img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform .9s var(--ease); }
     .gallery figure:hover img { transform: scale(1.07); }
+    .fair { margin-top: 64px; }
+    .fair-head { margin-bottom: 26px; max-width: 60ch; }
+    .fair-head em { font-style: italic; font-weight: 500; }
+    .fair-head h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 0 0 8px; }
+    .fair-head p { margin: 0; color: var(--muted); }
     .gallery figcaption { margin-top: 10px; color: var(--muted); font-size: .92rem; line-height: 1.4; }
     .more { display: inline-block; margin-top: 36px; color: var(--gold-deep); font-weight: 600; }
 
@@ -812,6 +817,42 @@
               <p>A repurposed reindeer, dressed with greenery and red berries and ready for Christmas.</p>
             </div>
           </article>
+        </div>
+        <div class="fair">
+          <div class="fair-head reveal">
+            <h3>Ready for the <em>Christmas fair</em></h3>
+            <p>Wreaths and table decorations, all individual pieces with no repeats. If one catches your eye, send a message.</p>
+          </div>
+          <div class="gallery">
+          <figure class="reveal">
+            <div class="frame">
+              <img src="images/fair-stall.jpg" width="720" height="720" loading="lazy" decoding="async"
+                   alt="The Wreath Wonders stall: wreaths on a wall display above a table of decorations and a Wreath Wonders banner">
+            </div>
+            <figcaption>The stall, all set up</figcaption>
+          </figure>
+          <figure class="reveal">
+            <div class="frame">
+              <img src="images/fair-centrepiece.jpg" width="720" height="720" loading="lazy" decoding="async"
+                   alt="Red plate centrepiece with mini bottle-brush trees, a toy train, a gold reindeer, poinsettias and a tall candle">
+            </div>
+            <figcaption>Train and trees centrepiece</figcaption>
+          </figure>
+          <figure class="reveal">
+            <div class="frame">
+              <img src="images/fair-wreaths-red-gold.jpg" width="720" height="720" loading="lazy" decoding="async"
+                   alt="Wreaths on a grid display: red and gold baubles, red berries, and a Ho Ho Ho sign">
+            </div>
+            <figcaption>Red and gold wreaths</figcaption>
+          </figure>
+          <figure class="reveal">
+            <div class="frame">
+              <img src="images/fair-wreaths-frosted.jpg" width="720" height="720" loading="lazy" decoding="async"
+                   alt="Wreaths on display: silver and blue roses, blue berries, candy canes with red ribbon, and holly">
+            </div>
+            <figcaption>Frosted and candy-cane wreaths</figcaption>
+          </figure>
+          </div>
         </div>
       </div>
     </section>
